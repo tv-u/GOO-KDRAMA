@@ -42,7 +42,7 @@ async function fetchDiscoverDramas() {
 
   for (let page = 1; page <= 2; page++) {
     try {
-      const url = `${BASE_URL}/discover/tv?api_key=`${TMDB_API_KEY}`&with_origin_country=KR&with_original_language=ko&sort_by=popularity.desc&page=`${page}`;
+      const url = `${BASE_URL}/discover/tv?api_key=${encodeURIComponent(TMDB_API_KEY)}&with_origin_country=KR&with_original_language=ko&sort_by=popularity.desc&page=${page}`;
       const data = await fetchJson(url);
 
       for (const item of data.results || []) {
@@ -141,7 +141,7 @@ async function buildDramaRecord(tmdbId, mediaType = 'tv') {
     status: data.status === 'Returning Series' ? 'Ongoing' : 'Completed',
     type: mediaType,
     language: country,
-hindiOnly: false,
+    hindiOnly: false,
     latestEpisode: totalEpisodes,
     seasons,
     cast,
