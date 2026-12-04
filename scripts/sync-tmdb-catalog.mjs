@@ -37,34 +37,28 @@ async function fetchJson(url, retries = 2) {
 }
 
 async function fetchDiscoverDramas() {
-  const endpoints = [
-    { url: `${BASE_URL}/trending/tv/week?api_key=${TMDB_API_KEY}`, type: 'tv' },
-    { url: `${BASE_URL}/discover/tv?api_key=${TMDB_API_KEY}&with_origin_country=KR&sort_by=popularity.desc&page=1`, type: 'tv' },
-    { url: `${BASE_URL}/discover/movie?api_key=${TMDB_API_KEY}&with_origin_country=KR&sort_by=popularity.desc&page=1`, type: 'movie' },
-    { url: `${BASE_URL}/discover/tv?api_key=${TMDB_API_KEY}&with_origin_country=CN&sort_by=popularity.desc&page=1`, type: 'tv' },
-    { url: `${BASE_URL}/discover/tv?api_key=${TMDB_API_KEY}&with_origin_country=JP&sort_by=popularity.desc&page=1`, type: 'tv' },
-  ];
-
   const targets = [];
   const seen = new Set();
-  const asianCountries = new Set(['KR', 'CN', 'TW', 'HK', 'JP', 'IN', 'TH']);
 
-  for (const ep of endpoints) {
+  for (let page = 1; page <= 2; page++) {
     try {
-      const data = await fetchJson(ep.url);
+      const url = `${BASE_URL}/discover/tv?api_key=`${TMDB_API_KEY}`&with_origin_country=KR&with_original_language=ko&sort_by=popularity.desc&page=`${page}`;
+      const data = await fetchJson(url);
+
       for (const item of data.results || []) {
-        const origins = item.origin_country || [];
-        const langOk = item.original_language === 'ko' || item.original_language === 'zh' || item.original_language === 'ja';
-        if ((ep.type === 'movie' || origins.some(code => asianCountries.has(code)) || langOk) && item.poster_path) {
-          const key = `${ep.type}:${item.id}`;
-          if (!seen.has(key)) {
-            seen.add(key);
-            targets.push({ id: item.id, type: ep.type });
-          }
+        if (
+          item.id &&
+          item.poster_path &&
+          item.original_language === 'ko' &&
+          (item.origin_country || []).includes('KR') &&
+          !seen.has(item.id)
+        ) {
+          seen.add(item.id);
+          targets.push({ id: item.id, type: 'tv' });
         }
       }
     } catch (err) {
-      console.warn(`Warning fetching discover endpoint: ${err.message}`);
+      console.warn(`Warning fetching Korean TMDB page: ${err.message}`);
     }
   }
 
@@ -129,7 +123,7 @@ async function buildDramaRecord(tmdbId, mediaType = 'tv') {
     tvdbId: data.external_ids?.tvdb_id ? Number(data.external_ids.tvdb_id) : undefined,
     youtubeKey: ytTrailer?.key || undefined,
     title,
-    hindiTitle: `${title} (Hindi Dubbed)`,
+    hindiTitle: title,
     country,
     year,
     rating: rating > 0 ? rating : 8.1,
@@ -146,7 +140,8 @@ async function buildDramaRecord(tmdbId, mediaType = 'tv') {
       : `https://image.tmdb.org/t/p/w500${data.poster_path}`,
     status: data.status === 'Returning Series' ? 'Ongoing' : 'Completed',
     type: mediaType,
-    language: 'Hindi Dubbed',
+    language: country,
+hindiOnly: false,
     latestEpisode: totalEpisodes,
     seasons,
     cast,
