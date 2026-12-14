@@ -1505,7 +1505,7 @@
         "name": "Lee Jung-jae",
         "character": "Seong Gi-hun / Player 456",
         "profilePath": "https://image.tmdb.org/t/p/w342/lx8oiTXL9lIx78KOXlrlvNfoz43.jpg",
-        "popularity": 3.5545
+        "popularity": 3.0778
       },
       {
         "id": 1296713,
@@ -1513,7 +1513,7 @@
         "name": "Yim Si-wan",
         "character": "Lee Myung-gi / Player 333",
         "profilePath": "https://image.tmdb.org/t/p/w342/xhItkYqo5DnFunTLBe65npwi0Me.jpg",
-        "popularity": 5.973
+        "popularity": 6.1538
       },
       {
         "id": 1557181,
@@ -1521,7 +1521,7 @@
         "name": "Wi Ha-jun",
         "character": "Detective Hwang Jun-ho",
         "profilePath": "https://image.tmdb.org/t/p/w342/tEZuIaMESdBw4LfNq3vshGR4VlP.jpg",
-        "popularity": 2.5254
+        "popularity": 3.3092
       },
       {
         "id": 2359937,
@@ -1529,7 +1529,7 @@
         "name": "Jo Yuri",
         "character": "Kim Jun-hee / Player 222",
         "profilePath": "https://image.tmdb.org/t/p/w342/4GwoDQFPwpaKldOTpGrIJUzBa9h.jpg",
-        "popularity": 3.8509
+        "popularity": 2.4792
       },
       {
         "id": 25002,
@@ -1537,7 +1537,7 @@
         "name": "Lee Byung-hun",
         "character": "Front Man / Hwang In-ho",
         "profilePath": "https://image.tmdb.org/t/p/w342/5p5LDbZtnKhXDZL5227ExukbnRo.jpg",
-        "popularity": 4.1189
+        "popularity": 5.1908
       },
       {
         "id": 1983073,
@@ -1545,7 +1545,7 @@
         "name": "Park Gyu-young",
         "character": "Kang No-eul / Guard 011",
         "profilePath": "https://image.tmdb.org/t/p/w342/8VWU3V1omprZmqk3Jk8EhDvwF6D.jpg",
-        "popularity": 3.2455
+        "popularity": 3.8398
       },
       {
         "id": 2523069,
@@ -1553,7 +1553,7 @@
         "name": "Kang Ae-sim",
         "character": "Jang Geum-ja / Player 149",
         "profilePath": "https://image.tmdb.org/t/p/w342/5ATCSXAD9QJ26G9UME5BlaQObz4.jpg",
-        "popularity": 2.2024
+        "popularity": 2.6759
       },
       {
         "id": 1299479,
@@ -1561,10 +1561,10 @@
         "name": "Lee Jin-uk",
         "character": "Park Gyeong-seok / Player 246",
         "profilePath": "https://image.tmdb.org/t/p/w342/uqzreNzDqiiSFCMv8bhzfSttHyk.jpg",
-        "popularity": 2.3587
+        "popularity": 2.8258
       }
     ],
-    "updatedAt": "2026-12-07T14:30:41.452Z"
+    "updatedAt": "2026-12-14T20:16:53.807Z"
   },
   {
     "id": "crash-landing-on-you",
@@ -2610,7 +2610,7 @@
       {
         "seasonNumber": 1,
         "name": "Season 1",
-        "episodeCount": 834,
+        "episodeCount": 835,
         "airDate": "2010-07-11",
         "poster": "https://image.tmdb.org/t/p/w342/g6oocQwTsvXN0OaYFYrwvHwqVEp.jpg"
       }
@@ -2622,7 +2622,7 @@
         "name": "Yu Jae-seok",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/1uktAM7R2Hgc3dynIXvzfACOmnW.jpg",
-        "popularity": 3.9583
+        "popularity": 3.8517
       },
       {
         "id": 1239238,
@@ -2630,7 +2630,7 @@
         "name": "Jee Seok-jin",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/mB3mQ3FOqFR5dIrbtyEpvckhCib.jpg",
-        "popularity": 1.9255
+        "popularity": 2.016
       },
       {
         "id": 1241035,
@@ -2638,7 +2638,7 @@
         "name": "Kim Jong-kook",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/56y9LaL65dbeaWZJt9dB7ifAUhR.jpg",
-        "popularity": 2.6016
+        "popularity": 2.6479
       },
       {
         "id": 138519,
@@ -2646,7 +2646,7 @@
         "name": "Haha",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/i3vcj3GI3TCmDlnI3aLA7pWKIuN.jpg",
-        "popularity": 2.8109
+        "popularity": 2.5826
       },
       {
         "id": 85174,
@@ -2654,7 +2654,7 @@
         "name": "Song Ji-hyo",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/f3QRDGEqHkeLBQZfWe3GbmHeuuX.jpg",
-        "popularity": 4.3276
+        "popularity": 4.6619
       },
       {
         "id": 1703373,
@@ -2662,7 +2662,7 @@
         "name": "Yang Se-chan",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/odyq0zKjgZjX9o9OWZDImsBCDHQ.jpg",
-        "popularity": 2.4289
+        "popularity": 2.3545
       },
       {
         "id": 4159889,
@@ -2670,7 +2670,7 @@
         "name": "Ji Ye-eun",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/fTJfTdEvOjeKpO4Q4sbFxS7fy6E.jpg",
-        "popularity": 2.1068
+        "popularity": 2.2266
       },
       {
         "id": 126351,
@@ -2678,10 +2678,10 @@
         "name": "Jeon So-min",
         "character": "Self – Former Member",
         "profilePath": "https://image.tmdb.org/t/p/w342/eKTdMgKkvMGrrb7Xj8U1EH8ooYu.jpg",
-        "popularity": 2.4738
+        "popularity": 2.5762
       }
     ],
-    "updatedAt": "2026-12-13T18:43:27.930Z"
+    "updatedAt": "2026-12-14T20:16:52.679Z"
   },
   {
     "id": "radio-star",
@@ -2723,7 +2723,7 @@
         "name": "Kim Gu-ra",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/eYj0vwQ99Pzfb91TX6CBgnV7Ne.jpg",
-        "popularity": 1.9825
+        "popularity": 2.0916
       },
       {
         "id": 2205888,
@@ -2731,7 +2731,7 @@
         "name": "Kim Guk-jin",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/aQuLoFCQ7XU6ovPtdrVykDS3Jxv.jpg",
-        "popularity": 0.7814
+        "popularity": 0.888
       },
       {
         "id": 1594569,
@@ -2739,7 +2739,7 @@
         "name": "Yoo Se-yoon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/5pP9ttOJnsCI9wrFC6mdiFsis7O.jpg",
-        "popularity": 1.9369
+        "popularity": 1.9372
       },
       {
         "id": 1703372,
@@ -2747,10 +2747,10 @@
         "name": "Jang Do-yeon",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/jf5izJkEzXrBhoC6QxwTjH1uOlG.jpg",
-        "popularity": 3.4306
+        "popularity": 3.9811
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.206Z"
+    "updatedAt": "2026-12-14T20:16:52.770Z"
   },
   {
     "id": "chicago-typewriter",
@@ -2895,7 +2895,7 @@
         "name": "Kim Young-cheol",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/f0O90cm6qFi8PvBKYuD2ugRLNlD.jpg",
-        "popularity": 1.4816
+        "popularity": 1.3542
       },
       {
         "id": 1622151,
@@ -2903,7 +2903,7 @@
         "name": "Min Kyung-hoon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/pRaOrGX36dTTnnxrswegaCoSCYI.jpg",
-        "popularity": 0.86
+        "popularity": 1.0752
       },
       {
         "id": 1250840,
@@ -2911,7 +2911,7 @@
         "name": "Kang Ho-dong",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/tceyY4cqTxkiar4jFjPnEaZ6QRZ.jpg",
-        "popularity": 2.5856
+        "popularity": 2.6927
       },
       {
         "id": 1250841,
@@ -2919,7 +2919,7 @@
         "name": "Lee Su-geun",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/zwEmEAS7CAuJLwhLhvSB09La1QM.jpg",
-        "popularity": 2.4849
+        "popularity": 2.491
       },
       {
         "id": 1241032,
@@ -2927,7 +2927,7 @@
         "name": "Kim Hee-chul",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/w521FQ30VXdvjEfj0sZcn1sON5b.jpg",
-        "popularity": 2.8086
+        "popularity": 2.8382
       },
       {
         "id": 1662829,
@@ -2935,7 +2935,7 @@
         "name": "Seo Jang-hoon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/w0sGoIEqQE1cKAgL7vlBxwbNDSd.jpg",
-        "popularity": 2.1469
+        "popularity": 2.4896
       },
       {
         "id": 1253793,
@@ -2943,10 +2943,10 @@
         "name": "Lee Sang-min",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/y9is5HFbPIyZtUpuKlbWyJPMlFn.jpg",
-        "popularity": 2.2369
+        "popularity": 2.4698
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.394Z"
+    "updatedAt": "2026-12-14T20:16:52.868Z"
   },
   {
     "id": "infinite-challenge",
@@ -3003,7 +3003,7 @@
         "name": "Yu Jae-seok",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/1uktAM7R2Hgc3dynIXvzfACOmnW.jpg",
-        "popularity": 3.9583
+        "popularity": 3.8517
       },
       {
         "id": 1619313,
@@ -3011,7 +3011,7 @@
         "name": "Park Myung-soo",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/pYCikF57BmoIMqOYJZEqLpSSk0O.jpg",
-        "popularity": 2.207
+        "popularity": 2.047
       },
       {
         "id": 1234597,
@@ -3019,7 +3019,7 @@
         "name": "Jeong Jun-ha",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/fNcdFdfAQuQXVd6fBLwH1ijXwvs.jpg",
-        "popularity": 2.1151
+        "popularity": 2.0019
       },
       {
         "id": 138519,
@@ -3027,7 +3027,7 @@
         "name": "Haha",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/i3vcj3GI3TCmDlnI3aLA7pWKIuN.jpg",
-        "popularity": 2.8109
+        "popularity": 2.5826
       },
       {
         "id": 1710469,
@@ -3035,7 +3035,7 @@
         "name": "Yang Se-hyung",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/5KFgASri0lSN7P2J1BCZCnXOsbC.jpg",
-        "popularity": 2.0241
+        "popularity": 2.3467
       },
       {
         "id": 1547167,
@@ -3043,7 +3043,7 @@
         "name": "Jeong Hyeong-don",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/9L4RG3cujCgTHjtDhFAG88gZiOX.jpg",
-        "popularity": 2.3731
+        "popularity": 2.2639
       },
       {
         "id": 1254667,
@@ -3051,7 +3051,7 @@
         "name": "Noh Hong-chul",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/d0UQQd792Y75IRNYzwxcz8uvN4N.jpg",
-        "popularity": 2.2215
+        "popularity": 2.1738
       },
       {
         "id": 1619560,
@@ -3059,10 +3059,10 @@
         "name": "Gil",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/tQ4E9MhTkPnsOnuAxD2TQWjrc5L.jpg",
-        "popularity": 0.7065
+        "popularity": 0.6984
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.064Z"
+    "updatedAt": "2026-12-14T20:16:52.723Z"
   },
   {
     "id": "home-alone",
@@ -3078,7 +3078,7 @@
     "rating": 7.2,
     "views": "182K",
     "duration": "90 min",
-    "totalEpisodes": 677,
+    "totalEpisodes": 679,
     "genres": [
       "Reality"
     ],
@@ -3088,7 +3088,7 @@
     "status": "Ongoing",
     "type": "tv",
     "language": "Hindi Dubbed",
-    "latestEpisode": 677,
+    "latestEpisode": 679,
     "seasons": [
       {
         "seasonNumber": 1,
@@ -3105,7 +3105,7 @@
         "name": "Park Na-rae",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/dUqQeDICulymBkia4eqQ40LKHPa.jpg",
-        "popularity": 2.3952
+        "popularity": 2.1117
       },
       {
         "id": 1594539,
@@ -3113,7 +3113,7 @@
         "name": "Jeon Hyun-moo",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/rJ1890Fh0ln5IQ4JywD3pkdlALY.jpg",
-        "popularity": 2.5195
+        "popularity": 2.7815
       },
       {
         "id": 1620765,
@@ -3121,7 +3121,7 @@
         "name": "Key",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/2f2n3A2cDtc8lgKfkd1NdsvEKhB.jpg",
-        "popularity": 1.8572
+        "popularity": 2.2374
       },
       {
         "id": 2332076,
@@ -3129,7 +3129,7 @@
         "name": "Hwasa",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/zfIgRBmgxUZB5ASKfKWw30KEsQm.jpg",
-        "popularity": 2.3813
+        "popularity": 2.561
       },
       {
         "id": 2318652,
@@ -3137,7 +3137,7 @@
         "name": "Code Kunst",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/jrNqyZRJpNfYypaChI5yFZkhp3g.jpg",
-        "popularity": 1.6792
+        "popularity": 1.7683
       },
       {
         "id": 2332082,
@@ -3145,7 +3145,7 @@
         "name": "Kian84",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/wjNKFnCPaEEuhXVmgWUbi4qgdWq.jpg",
-        "popularity": 1.0149
+        "popularity": 0.809
       },
       {
         "id": 1348986,
@@ -3153,7 +3153,7 @@
         "name": "Lee Jang-woo",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/bZq5YpRBgtVflLvoDQU8nivrpCz.jpg",
-        "popularity": 1.3851
+        "popularity": 1.5475
       },
       {
         "id": 1134769,
@@ -3161,10 +3161,10 @@
         "name": "Lee Ju-seung",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/6yJqT18fiQDEPtMEoU2OWU5x4tG.jpg",
-        "popularity": 2.6079
+        "popularity": 2.6807
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.668Z"
+    "updatedAt": "2026-12-14T20:16:53.084Z"
   },
   {
     "id": "you-hee-yeol-s-sketchbook",
@@ -3205,10 +3205,10 @@
         "name": "You Hee-yeol",
         "character": "Self - Host",
         "profilePath": "https://image.tmdb.org/t/p/w342/yG6W3e81Q5gFgIzZut0ic2H1tIO.jpg",
-        "popularity": 1.4646
+        "popularity": 1.367
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.383Z",
+    "updatedAt": "2026-12-14T20:16:53.360Z",
     "imdbId": "tt30984628"
   },
   {
@@ -3641,10 +3641,10 @@
         "name": "Kim Byung-man",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/rEZ4LALVCDh6RXvd3l3SzYbzKlb.jpg",
-        "popularity": 1.1012
+        "popularity": 1.2413
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.298Z"
+    "updatedAt": "2026-12-14T20:16:52.824Z"
   },
   {
     "id": "my-little-old-boy",
@@ -3687,7 +3687,7 @@
         "name": "Shin Dong-yup",
         "character": "Self - MC",
         "profilePath": "https://image.tmdb.org/t/p/w342/iMzzz78MnoBpzrVyjMnG6DqkfmZ.jpg",
-        "popularity": 2.6366
+        "popularity": 3.0598
       },
       {
         "id": 1662829,
@@ -3695,10 +3695,10 @@
         "name": "Seo Jang-hoon",
         "character": "Self - MC",
         "profilePath": "https://image.tmdb.org/t/p/w342/w0sGoIEqQE1cKAgL7vlBxwbNDSd.jpg",
-        "popularity": 2.1469
+        "popularity": 2.4896
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.903Z"
+    "updatedAt": "2026-12-14T20:16:52.967Z"
   },
   {
     "id": "2-days-and-1-night",
@@ -3749,7 +3749,7 @@
       {
         "seasonNumber": 4,
         "name": "Season 4",
-        "episodeCount": 353,
+        "episodeCount": 354,
         "airDate": "2019-12-08",
         "poster": "https://image.tmdb.org/t/p/w342/qezeCEkIKHQM5iwyVeYBuXmYA2h.jpg"
       }
@@ -3761,7 +3761,7 @@
         "name": "Kim Jong-min",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/bKnGJpF0t1uUlMG9v7Ju0lM51j4.jpg",
-        "popularity": 4.759
+        "popularity": 3.7793
       },
       {
         "id": 1574049,
@@ -3769,7 +3769,7 @@
         "name": "Moon Se-yoon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/yZcIy4f26nucELl6m3DcLahX0FR.jpg",
-        "popularity": 2.6706
+        "popularity": 2.7347
       },
       {
         "id": 1875834,
@@ -3777,7 +3777,7 @@
         "name": "DinDin",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/3blQZpmbPuxQ9iMTkV0oaOnrd0s.jpg",
-        "popularity": 2.3548
+        "popularity": 2.2937
       },
       {
         "id": 1894261,
@@ -3785,7 +3785,7 @@
         "name": "Yoo Seon-ho",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/hVtbZIWtXsXN6z9JGO9HI2tKpLq.jpg",
-        "popularity": 1.3627
+        "popularity": 1.4586
       },
       {
         "id": 1523030,
@@ -3793,7 +3793,7 @@
         "name": "Jo Se-ho",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/byV2UFSUJg39LPJyOutL1z0v2HY.jpg",
-        "popularity": 2.8753
+        "popularity": 2.7329
       },
       {
         "id": 1257963,
@@ -3801,10 +3801,10 @@
         "name": "Lee Joon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/bF3Zg2vzl4wUnFgcPhcS1J3Csxe.jpg",
-        "popularity": 2.3009
+        "popularity": 2.2114
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.767Z"
+    "updatedAt": "2026-12-14T20:16:53.011Z"
   },
   {
     "id": "amazing-saturday",
@@ -3848,7 +3848,7 @@
         "name": "Shin Dong-yup",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/iMzzz78MnoBpzrVyjMnG6DqkfmZ.jpg",
-        "popularity": 2.6366
+        "popularity": 3.0598
       },
       {
         "id": 1703375,
@@ -3856,7 +3856,7 @@
         "name": "Park Na-rae",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/dUqQeDICulymBkia4eqQ40LKHPa.jpg",
-        "popularity": 2.3952
+        "popularity": 2.1117
       },
       {
         "id": 83382,
@@ -3864,7 +3864,7 @@
         "name": "Kim Dong-hyun",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/jDq3sZAtOczM09AG1NvCrXSsK7s.jpg",
-        "popularity": 2.3151
+        "popularity": 2.6643
       },
       {
         "id": 1625142,
@@ -3872,7 +3872,7 @@
         "name": "Lee Min-ho",
         "character": "Self / Main Host",
         "profilePath": "https://image.tmdb.org/t/p/w342/gfdninENLAwox0le8TImLwMYSOd.jpg",
-        "popularity": 2.3266
+        "popularity": 2.4174
       },
       {
         "id": 1574049,
@@ -3880,7 +3880,7 @@
         "name": "Moon Se-yoon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/yZcIy4f26nucELl6m3DcLahX0FR.jpg",
-        "popularity": 2.6706
+        "popularity": 2.7347
       },
       {
         "id": 1620765,
@@ -3888,7 +3888,7 @@
         "name": "Key",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/2f2n3A2cDtc8lgKfkd1NdsvEKhB.jpg",
-        "popularity": 1.8572
+        "popularity": 2.2374
       },
       {
         "id": 2018022,
@@ -3896,7 +3896,7 @@
         "name": "Hanhae",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/jyc9HDQDmJC4PthBUdw95XJJog9.jpg",
-        "popularity": 1.3181
+        "popularity": 1.5722
       },
       {
         "id": 1260310,
@@ -3904,10 +3904,10 @@
         "name": "Taeyeon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/oDHFWR6JHmQnmNbl73et1G4KzGc.jpg",
-        "popularity": 2.6923
+        "popularity": 2.7446
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.995Z"
+    "updatedAt": "2026-12-14T20:16:53.130Z"
   },
   {
     "id": "inkigayo",
@@ -3950,7 +3950,7 @@
       }
     ],
     "cast": [],
-    "updatedAt": "2026-12-13T18:43:29.087Z"
+    "updatedAt": "2026-12-14T20:16:53.228Z"
   },
   {
     "id": "mystery-music-show-king-of-mask-singer",
@@ -3993,7 +3993,7 @@
         "name": "Kim Sung-joo",
         "character": "Self - Host",
         "profilePath": "https://image.tmdb.org/t/p/w342/3C1Hkef7umuLjbboSQvJtFudmpE.jpg",
-        "popularity": 2.0853
+        "popularity": 2.2238
       },
       {
         "id": 1628212,
@@ -4001,10 +4001,10 @@
         "name": "Kim Gu-ra",
         "character": "Self - Panelist",
         "profilePath": "https://image.tmdb.org/t/p/w342/eYj0vwQ99Pzfb91TX6CBgnV7Ne.jpg",
-        "popularity": 1.9825
+        "popularity": 2.0916
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.087Z"
+    "updatedAt": "2026-12-14T20:16:53.765Z"
   },
   {
     "id": "nonstop",
@@ -4081,7 +4081,7 @@
         "name": "Lim Eun-kyung",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/6XB6iMIWHb2KBFOxEKXPWogRc9Y.jpg",
-        "popularity": 1.0595
+        "popularity": 1.0251
       },
       {
         "id": 1623703,
@@ -4089,7 +4089,7 @@
         "name": "Park Hee-jin",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/h6ZyfT570WgvhZ9wrmgTovnxuMS.jpg",
-        "popularity": 1.0794
+        "popularity": 1.3746
       },
       {
         "id": 1623724,
@@ -4097,7 +4097,7 @@
         "name": "Lee Sang-mi",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/jyc9HDQDmJC4PthBUdw95XJJog9.jpg",
-        "popularity": 0.0738
+        "popularity": 0.1604
       },
       {
         "id": 1623728,
@@ -4105,7 +4105,7 @@
         "name": "Uhm Hyun-kyung",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/ekBPnpmP8nN2XMpujoC3A4SU6IJ.jpg",
-        "popularity": 1.6485
+        "popularity": 1.7406
       },
       {
         "id": 1623729,
@@ -4113,7 +4113,7 @@
         "name": "Lee Ayumi",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/a7iJ7kM6EJ6IkEM5hJ7N9eAo5tl.jpg",
-        "popularity": 1.1702
+        "popularity": 1.0409
       },
       {
         "id": 1623730,
@@ -4129,7 +4129,7 @@
         "name": "Kim Chang-wan",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/g1F7rIJ1FVMct4O0Q6B63RD7ICd.jpg",
-        "popularity": 2.3474
+        "popularity": 2.5592
       },
       {
         "id": 117376,
@@ -4137,10 +4137,10 @@
         "name": "Seo Jae-kyeong",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/nnbCQ5nNo81lHZrWB8QVPXD9gIC.jpg",
-        "popularity": 0.929
+        "popularity": 0.8901
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.185Z"
+    "updatedAt": "2026-12-14T20:16:53.276Z"
   },
   {
     "id": "show-music-core",
@@ -4183,7 +4183,7 @@
         "name": "Younghoon",
         "character": "MC (Episode 832 - Present)",
         "profilePath": "https://image.tmdb.org/t/p/w342/xWqz59CHi5XP6jOF8IAhmhW99ZV.jpg",
-        "popularity": 2.6038
+        "popularity": 3.0939
       },
       {
         "id": 2176671,
@@ -4191,7 +4191,7 @@
         "name": "Lee Jung-ha",
         "character": "MC (Episode 832 - Present)",
         "profilePath": "https://image.tmdb.org/t/p/w342/pCUlAO603SXqfvpp5cOCccNFsgL.jpg",
-        "popularity": 2.142
+        "popularity": 2.4709
       },
       {
         "id": 3786426,
@@ -4199,7 +4199,7 @@
         "name": "Sullyoon",
         "character": "MC (Episode 804 - Present)",
         "profilePath": "https://image.tmdb.org/t/p/w342/7225PexjDkZvdJ80RI50zJgY4Di.jpg",
-        "popularity": 1.8669
+        "popularity": 1.9763
       },
       {
         "id": 2368916,
@@ -4207,7 +4207,7 @@
         "name": "Jungwoo",
         "character": "MC",
         "profilePath": "https://image.tmdb.org/t/p/w342/pVvj4tdP6VcCGHSxhfiFzlBeqxX.jpg",
-        "popularity": 1.3389
+        "popularity": 1.4177
       },
       {
         "id": 2021737,
@@ -4215,7 +4215,7 @@
         "name": "Lee Know",
         "character": "MC",
         "profilePath": "https://image.tmdb.org/t/p/w342/sAjPzyMO6ClA667zAEH3DoT5TD2.jpg",
-        "popularity": 3.2391
+        "popularity": 2.968
       },
       {
         "id": 2117360,
@@ -4223,10 +4223,10 @@
         "name": "Kim Min-ju",
         "character": "MC",
         "profilePath": "https://image.tmdb.org/t/p/w342/egMmX5YaltrE86tH6ywukCWoeqS.jpg",
-        "popularity": 2.3824
+        "popularity": 2.7564
       }
     ],
-    "updatedAt": "2026-12-13T18:43:28.525Z"
+    "updatedAt": "2026-12-14T20:16:52.922Z"
   },
   {
     "id": "tv-animal-farm",
@@ -4269,7 +4269,7 @@
         "name": "Jung Sun-hee",
         "character": "진행자",
         "profilePath": "https://image.tmdb.org/t/p/w342/4uv6JEHDLt7jNiYOl3g1aLYO1tI.jpg",
-        "popularity": 0.4663
+        "popularity": 0.4402
       },
       {
         "id": 1350138,
@@ -4277,7 +4277,7 @@
         "name": "Shin Dong-yup",
         "character": "진행자",
         "profilePath": "https://image.tmdb.org/t/p/w342/iMzzz78MnoBpzrVyjMnG6DqkfmZ.jpg",
-        "popularity": 2.6366
+        "popularity": 3.0598
       },
       {
         "id": 1619570,
@@ -4285,7 +4285,7 @@
         "name": "Tony An",
         "character": "진행자",
         "profilePath": "https://image.tmdb.org/t/p/w342/sNMkQmafV2IE06JtAUc4vnkG532.jpg",
-        "popularity": 1.4825
+        "popularity": 1.3636
       },
       {
         "id": 1547207,
@@ -4293,10 +4293,10 @@
         "name": "JOY",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/4S14P69iASzrsAPaSJqBlh07hj0.jpg",
-        "popularity": 2.65
+        "popularity": 2.5442
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.802Z"
+    "updatedAt": "2026-12-14T20:16:53.585Z"
   },
   {
     "id": "idol-radio",
@@ -4357,7 +4357,7 @@
         "name": "Sunwoo",
         "character": "DJ",
         "profilePath": "https://image.tmdb.org/t/p/w342/eklk8KH3kvCwmyVQmDY37Kstp2j.jpg",
-        "popularity": 1.9093
+        "popularity": 2.0181
       },
       {
         "id": 3121204,
@@ -4365,10 +4365,10 @@
         "name": "Eric",
         "character": "DJ",
         "profilePath": "https://image.tmdb.org/t/p/w342/vHDof1Pl8L8vGXTqECnk5m8z6Dg.jpg",
-        "popularity": 1.5151
+        "popularity": 1.5104
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.570Z"
+    "updatedAt": "2026-12-14T20:16:53.542Z"
   },
   {
     "id": "hope",
@@ -5650,7 +5650,7 @@
         "name": "Defconn",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/rJOPkah2hKdTm0VFatzqxg4tISB.jpg",
-        "popularity": 1.7826
+        "popularity": 1.9085
       },
       {
         "id": 1547167,
@@ -5658,10 +5658,10 @@
         "name": "Jeong Hyeong-don",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/9L4RG3cujCgTHjtDhFAG88gZiOX.jpg",
-        "popularity": 2.3731
+        "popularity": 2.2639
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.284Z"
+    "updatedAt": "2026-12-14T20:16:53.174Z"
   },
   {
     "id": "memoir-of-a-murderer",
@@ -6482,10 +6482,10 @@
         "name": "Yu Jae-seok",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/1uktAM7R2Hgc3dynIXvzfACOmnW.jpg",
-        "popularity": 3.9583
+        "popularity": 3.8517
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.476Z"
+    "updatedAt": "2026-12-14T20:16:53.452Z"
   },
   {
     "id": "100-days-of-deception",
@@ -6646,7 +6646,7 @@
         "name": "Yu Jae-seok",
         "character": "Self - Big Honey",
         "profilePath": "https://image.tmdb.org/t/p/w342/1uktAM7R2Hgc3dynIXvzfACOmnW.jpg",
-        "popularity": 3.9583
+        "popularity": 3.8517
       },
       {
         "id": 1523030,
@@ -6654,10 +6654,10 @@
         "name": "Jo Se-ho",
         "character": "Self - Little Honey",
         "profilePath": "https://image.tmdb.org/t/p/w342/byV2UFSUJg39LPJyOutL1z0v2HY.jpg",
-        "popularity": 2.8753
+        "popularity": 2.7329
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.894Z"
+    "updatedAt": "2026-12-14T20:16:53.672Z"
   },
   {
     "id": "obsessed",
@@ -7700,7 +7700,7 @@
         "name": "Jeon Hyun-moo",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/rJ1890Fh0ln5IQ4JywD3pkdlALY.jpg",
-        "popularity": 2.5195
+        "popularity": 2.7815
       },
       {
         "id": 1621350,
@@ -7708,7 +7708,7 @@
         "name": "Song Eun-yi",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/9L4FpVWBn0GUJLtDTt117ISoPxQ.jpg",
-        "popularity": 1.8465
+        "popularity": 1.8317
       },
       {
         "id": 1963223,
@@ -7716,7 +7716,7 @@
         "name": "Yoo Byung-jae",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/ct2r00JX472zoNMcqUWGv12gQnv.jpg",
-        "popularity": 1.8796
+        "popularity": 2.0859
       },
       {
         "id": 1710469,
@@ -7724,7 +7724,7 @@
         "name": "Yang Se-hyung",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/5KFgASri0lSN7P2J1BCZCnXOsbC.jpg",
-        "popularity": 2.0241
+        "popularity": 2.3467
       },
       {
         "id": 1627781,
@@ -7732,10 +7732,10 @@
         "name": "Lee Young-ja",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/aGW2XzxjIz8egikXY2OoU6A3crM.jpg",
-        "popularity": 0.9456
+        "popularity": 1.0129
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.663Z"
+    "updatedAt": "2026-12-14T20:16:53.499Z"
   },
   {
     "id": "we-got-married",
@@ -7798,7 +7798,7 @@
         "name": "Eric Nam",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/gEH0b5q9tupL49dmUFkjm9dnxP2.jpg",
-        "popularity": 1.8069
+        "popularity": 2.0623
       },
       {
         "id": 1539326,
@@ -7806,7 +7806,7 @@
         "name": "Solar",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/cB8d0e1AsrkGAFDZ0ULAGRfHQou.jpg",
-        "popularity": 1.6129
+        "popularity": 1.6078
       },
       {
         "id": 1523030,
@@ -7814,7 +7814,7 @@
         "name": "Jo Se-ho",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/byV2UFSUJg39LPJyOutL1z0v2HY.jpg",
-        "popularity": 2.8753
+        "popularity": 2.7329
       },
       {
         "id": 1610780,
@@ -7822,7 +7822,7 @@
         "name": "Cao Lu",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/rG4ve8VgCSEGizp8ilmI2O0OW1p.jpg",
-        "popularity": 1.5724
+        "popularity": 1.4713
       },
       {
         "id": 1547209,
@@ -7830,7 +7830,7 @@
         "name": "Kwak Si-yang",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/8fHGivHyjPxWjLFNlFratxey0To.jpg",
-        "popularity": 2.5628
+        "popularity": 2.5334
       },
       {
         "id": 148673,
@@ -7838,7 +7838,7 @@
         "name": "Kim So-yeon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/3N97WhQVtQjyVYtmrrTK4Wt98Rc.jpg",
-        "popularity": 3.3321
+        "popularity": 3.3177
       },
       {
         "id": 980289,
@@ -7846,7 +7846,7 @@
         "name": "Oh Min-suk",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/14gxqx1Wq6lx9c2u5czh9buLdGl.jpg",
-        "popularity": 1.5582
+        "popularity": 1.5899
       },
       {
         "id": 235338,
@@ -7854,10 +7854,10 @@
         "name": "Kang Ye-won",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/sGFYYeV2WeM1wHZFFJCrXDfq014.jpg",
-        "popularity": 1.7056
+        "popularity": 1.895
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.177Z"
+    "updatedAt": "2026-12-14T20:16:53.628Z"
   },
   {
     "id": "super-wings",
@@ -8051,7 +8051,7 @@
       {
         "seasonNumber": 24,
         "name": "Season 24",
-        "episodeCount": 9
+        "episodeCount": 11
       }
     ],
     "cast": [
@@ -8061,7 +8061,7 @@
         "name": "Moon Nam-sook",
         "character": "Jett (voice)",
         "profilePath": "https://image.tmdb.org/t/p/w342/r95PImNqz7yRDuh9gHXOQxgmQfk.jpg",
-        "popularity": 0.9611
+        "popularity": 0.8625
       },
       {
         "id": 3360958,
@@ -8069,7 +8069,7 @@
         "name": "Chang Eun-sook",
         "character": "Dizzy (voice)",
         "profilePath": "https://image.tmdb.org/t/p/w342/6IG22ljWttPzD0BjAl01H6DJ2Tk.jpg",
-        "popularity": 0.7666
+        "popularity": 0.9075
       },
       {
         "id": 1577669,
@@ -8077,7 +8077,7 @@
         "name": "Hong So-young",
         "character": "Donnie (voice)",
         "profilePath": "https://image.tmdb.org/t/p/w342/9CpQ4VSfp5r7uKLE0Jz7s9f3Xy1.jpg",
-        "popularity": 1.2391
+        "popularity": 1.0933
       },
       {
         "id": 1831726,
@@ -8085,7 +8085,7 @@
         "name": "Jeon Tae-yeol",
         "character": "Jerome (voice)",
         "profilePath": "https://image.tmdb.org/t/p/w342/arVlLLrPgdi3O18wQQsAmE2aI9a.jpg",
-        "popularity": 1.5207
+        "popularity": 1.4537
       },
       {
         "id": 4694733,
@@ -8093,7 +8093,7 @@
         "name": "Jeong Yeong-wung",
         "character": "Paul (voice)",
         "profilePath": "https://image.tmdb.org/t/p/w342/gQstIoH8NGk1KG7NDDQhFmOdl7j.jpg",
-        "popularity": 0.3311
+        "popularity": 0.4066
       },
       {
         "id": 4043549,
@@ -8101,7 +8101,7 @@
         "name": "Lim Chae-heon",
         "character": "Grand Albert (voice)",
         "profilePath": "https://image.tmdb.org/t/p/w342/jyc9HDQDmJC4PthBUdw95XJJog9.jpg",
-        "popularity": 0.3315
+        "popularity": 0.271
       },
       {
         "id": 1258343,
@@ -8109,7 +8109,7 @@
         "name": "Oya Küçümen",
         "character": "Golden Boy (Türkçe - ses)",
         "profilePath": "https://image.tmdb.org/t/p/w342/gMbCZoRni00sykUu6pdLjD65vPH.jpg",
-        "popularity": 0.2142
+        "popularity": 0.1911
       },
       {
         "id": 6434908,
@@ -8117,10 +8117,10 @@
         "name": "İlham Erdoğan",
         "character": "Golden Wheels (Türkçe - ses)",
         "profilePath": "https://image.tmdb.org/t/p/w342/jyc9HDQDmJC4PthBUdw95XJJog9.jpg",
-        "popularity": 0.1997
+        "popularity": 0.1722
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.403Z"
+    "updatedAt": "2026-12-14T20:16:54.425Z"
   },
   {
     "id": "unanswered-questions",
@@ -8134,7 +8134,7 @@
     "rating": 8,
     "views": "104K",
     "duration": "45 min",
-    "totalEpisodes": 761,
+    "totalEpisodes": 763,
     "genres": [
       "Documentary",
       "Talk"
@@ -8146,7 +8146,7 @@
     "type": "tv",
     "language": "Korean",
     "hindiOnly": false,
-    "latestEpisode": 761,
+    "latestEpisode": 763,
     "seasons": [
       {
         "seasonNumber": 1,
@@ -8175,10 +8175,10 @@
         "name": "Kim Sang-joong",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/udcxh8bqXLy9rGpqE9S994JdQEP.jpg",
-        "popularity": 2.2082
+        "popularity": 2.212
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.687Z"
+    "updatedAt": "2026-12-14T20:16:54.580Z"
   },
   {
     "id": "show-champion",
@@ -8319,7 +8319,7 @@
         "name": "Lee Young-ja",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/aGW2XzxjIz8egikXY2OoU6A3crM.jpg",
-        "popularity": 0.9456
+        "popularity": 1.0129
       },
       {
         "id": 1627783,
@@ -8327,7 +8327,7 @@
         "name": "Jung Chan-woo",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/m3utSeAJl2DebFWwdSgVPieJuQw.jpg",
-        "popularity": 0.7516
+        "popularity": 0.6905
       },
       {
         "id": 1627784,
@@ -8335,7 +8335,7 @@
         "name": "Kim Tae-Kyun",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/ptw1vUE0jYmrOxvjDhBTnkyc87b.jpg",
-        "popularity": 0.4399
+        "popularity": 0.3448
       },
       {
         "id": 1510022,
@@ -8343,7 +8343,7 @@
         "name": "Gong Seung-yeon",
         "character": "Herself",
         "profilePath": "https://image.tmdb.org/t/p/w342/udpCZrF7LCI434PxureBrdZeOf7.jpg",
-        "popularity": 3.0036
+        "popularity": 3.2224
       },
       {
         "id": 1350138,
@@ -8351,10 +8351,10 @@
         "name": "Shin Dong-yup",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/iMzzz78MnoBpzrVyjMnG6DqkfmZ.jpg",
-        "popularity": 2.6366
+        "popularity": 3.0598
       }
     ],
-    "updatedAt": "2026-12-13T18:43:29.994Z"
+    "updatedAt": "2026-12-14T20:16:53.718Z"
   },
   {
     "id": "chef-my-fridge",
@@ -8393,7 +8393,7 @@
       {
         "seasonNumber": 2,
         "name": "Season 2",
-        "episodeCount": 101,
+        "episodeCount": 102,
         "airDate": "2024-12-15",
         "poster": "https://image.tmdb.org/t/p/w342/q0ZjzXScH2bZgqIWlT2xAQOPAH8.jpg"
       }
@@ -8405,7 +8405,7 @@
         "name": "Kim Sung-joo",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/3C1Hkef7umuLjbboSQvJtFudmpE.jpg",
-        "popularity": 2.0853
+        "popularity": 2.2238
       },
       {
         "id": 1644623,
@@ -8413,7 +8413,7 @@
         "name": "Ahn Jung-hwan",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/kK1NVab6cXPIyabFeNfd7v3ePxg.jpg",
-        "popularity": 1.7386
+        "popularity": 2.0146
       },
       {
         "id": 2139767,
@@ -8421,7 +8421,7 @@
         "name": "Lee Yeon-bok",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/hfScBZ76Ll8Qw10f8ulYqDjzrsY.jpg",
-        "popularity": 1.643
+        "popularity": 1.8517
       },
       {
         "id": 2475009,
@@ -8429,7 +8429,7 @@
         "name": "Kim Poong",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/5ZkcGu2803bwTai12uOduo80Tqn.jpg",
-        "popularity": 1.7521
+        "popularity": 1.6048
       },
       {
         "id": 3135712,
@@ -8437,7 +8437,7 @@
         "name": "Choi Hyun-seok",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/aDijjlpmq67qv9PvLVbf2Axhjwz.jpg",
-        "popularity": 1.125
+        "popularity": 1.1229
       },
       {
         "id": 3135714,
@@ -8445,7 +8445,7 @@
         "name": "Jung Ho-young",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/rnIqz4YCs4WO7pQCYuHiauKDAS3.jpg",
-        "popularity": 0.8264
+        "popularity": 1.0112
       },
       {
         "id": 3254025,
@@ -8453,7 +8453,7 @@
         "name": "Edward Lee",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/xZ9VaBt7aEG6j0Ga0J0sdYWyW8I.jpg",
-        "popularity": 0.3664
+        "popularity": 0.3751
       },
       {
         "id": 5118319,
@@ -8461,10 +8461,10 @@
         "name": "Lee Mi-young",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/jyc9HDQDmJC4PthBUdw95XJJog9.jpg",
-        "popularity": 0.2571
+        "popularity": 0.2105
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.269Z"
+    "updatedAt": "2026-12-14T20:16:53.864Z"
   },
   {
     "id": "three-guys-and-three-girls",
@@ -8750,7 +8750,7 @@
         "name": "Noh Hong-chul",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/d0UQQd792Y75IRNYzwxcz8uvN4N.jpg",
-        "popularity": 2.2215
+        "popularity": 2.1738
       },
       {
         "id": 1703375,
@@ -8758,7 +8758,7 @@
         "name": "Park Na-rae",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/dUqQeDICulymBkia4eqQ40LKHPa.jpg",
-        "popularity": 2.3952
+        "popularity": 2.1117
       },
       {
         "id": 1621351,
@@ -8766,18 +8766,18 @@
         "name": "Kim Sook",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/vcW8ErO1c8Py6DAyDG5o4FM0Wij.jpg",
-        "popularity": 2.2294
+        "popularity": 2.2285
       },
       {
         "id": 1628179,
         "slug": "1628179-jang-dong-min",
         "name": "Jang Dong-min",
         "character": "Self",
-        "profilePath": "https://image.tmdb.org/t/p/w342/lL2UrhCd3mBn3URsW91tlQAPrbt.jpg",
-        "popularity": 3.0917
+        "profilePath": "https://image.tmdb.org/t/p/w342/38zYDW6rjLBjGX5uDw4FoPqovOi.jpg",
+        "popularity": 3.0616
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.591Z"
+    "updatedAt": "2026-12-14T20:16:53.907Z"
   },
   {
     "id": "soonpoong-clinic",
@@ -9000,7 +9000,7 @@
         "name": "Park Joo-ho",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/rgGfylPUAfrOb6NvyFd5bMJEe8V.jpg",
-        "popularity": 0.4406
+        "popularity": 0.4237
       },
       {
         "id": 1673497,
@@ -9008,7 +9008,7 @@
         "name": "Park Ji-young",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/mwIZ7JjkELclzNERSHe9pFHR24U.jpg",
-        "popularity": 2.9762
+        "popularity": 3.299
       },
       {
         "id": 2326574,
@@ -9016,7 +9016,7 @@
         "name": "Park Na-eun",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/5fyjcckTh0eWyGftn8K6LgSdIgY.jpg",
-        "popularity": 0.521
+        "popularity": 0.466
       },
       {
         "id": 1695756,
@@ -9024,7 +9024,7 @@
         "name": "Park Soo-hong",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/MxZ31aVyZITpa39L7KA8IiZcNv.jpg",
-        "popularity": 1.361
+        "popularity": 1.4168
       },
       {
         "id": 62333,
@@ -9032,7 +9032,7 @@
         "name": "Choi Ji-woo",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/ysPp0U285rWrCBlo0AfKFbpwoOH.jpg",
-        "popularity": 2.5493
+        "popularity": 2.3193
       },
       {
         "id": 1621353,
@@ -9040,10 +9040,10 @@
         "name": "An Young-mi",
         "character": "Main Role",
         "profilePath": "https://image.tmdb.org/t/p/w342/vO40MBk2zqUko0OV25jBvt4Abli.jpg",
-        "popularity": 1.4565
+        "popularity": 1.234
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.497Z"
+    "updatedAt": "2026-12-14T20:16:53.401Z"
   },
   {
     "id": "comedy-big-league",
@@ -9971,10 +9971,10 @@
         "name": "Lee Mu-jin",
         "character": "Self - Host",
         "profilePath": "https://image.tmdb.org/t/p/w342/69AKvrLyMsFx8BkaKm7cN1bQ3Gb.jpg",
-        "popularity": 1.4276
+        "popularity": 1.5078
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.869Z"
+    "updatedAt": "2026-12-14T20:16:54.469Z"
   },
   {
     "id": "same-bed-different-dreams",
@@ -10023,7 +10023,7 @@
         "name": "Kim Gu-ra",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/eYj0vwQ99Pzfb91TX6CBgnV7Ne.jpg",
-        "popularity": 1.9825
+        "popularity": 2.0916
       },
       {
         "id": 1662829,
@@ -10031,7 +10031,7 @@
         "name": "Seo Jang-hoon",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/w0sGoIEqQE1cKAgL7vlBxwbNDSd.jpg",
-        "popularity": 2.1469
+        "popularity": 2.4896
       },
       {
         "id": 1621351,
@@ -10039,10 +10039,10 @@
         "name": "Kim Sook",
         "character": "Self",
         "profilePath": "https://image.tmdb.org/t/p/w342/vcW8ErO1c8Py6DAyDG5o4FM0Wij.jpg",
-        "popularity": 2.2294
+        "popularity": 2.2285
       }
     ],
-    "updatedAt": "2026-12-13T18:43:30.961Z"
+    "updatedAt": "2026-12-14T20:16:54.528Z"
   },
   {
     "id": "loona-tv",
@@ -11156,7 +11156,7 @@
         "name": "Jeon Moo-song",
         "character": "Judge",
         "profilePath": "https://image.tmdb.org/t/p/w342/izJLjZyJ7RMPxUg4WlJP9ix5ShK.jpg",
-        "popularity": 1.924
+        "popularity": 1.941
       },
       {
         "id": 1500578,
@@ -11164,10 +11164,10 @@
         "name": "Kang Seok-woo",
         "character": "Judge",
         "profilePath": "https://image.tmdb.org/t/p/w342/5cwrtv9XcCLBsCDrL7UoKJXnsOE.jpg",
-        "popularity": 1.42
+        "popularity": 1.4686
       }
     ],
-    "updatedAt": "2026-12-12T19:09:47.203Z"
+    "updatedAt": "2026-12-14T20:16:54.623Z"
   },
   {
     "id": "rude-miss-young-ae",
@@ -11179,7 +11179,7 @@
     "hindiTitle": "Rude Miss Young Ae",
     "country": "Korean",
     "year": 2007,
-    "rating": 0,
+    "rating": 8.2,
     "views": "56K",
     "duration": "60 min",
     "totalEpisodes": 301,
@@ -11322,7 +11322,7 @@
         "name": "Kim Hyun-sook",
         "character": "Lee Young-Ae",
         "profilePath": "https://image.tmdb.org/t/p/w342/7m4Hr4M1VpjK3AHoYoNfQW1fWu3.jpg",
-        "popularity": 0.8603
+        "popularity": 1.368
       },
       {
         "id": 1113060,
@@ -11330,7 +11330,7 @@
         "name": "Lee Seung-joon",
         "character": "Lee Seung-Joon",
         "profilePath": "https://image.tmdb.org/t/p/w342/qWfiZhhJaXo0fegGPlChelFkoN6.jpg",
-        "popularity": 2.5489
+        "popularity": 2.1178
       },
       {
         "id": 1251516,
@@ -11338,7 +11338,7 @@
         "name": "Lee Kyu-han",
         "character": "Lee Gyu-Han",
         "profilePath": "https://image.tmdb.org/t/p/w342/vcnehXdPtRoLzkOJLRYnuIusCdg.jpg",
-        "popularity": 0.6865
+        "popularity": 1.8328
       },
       {
         "id": 980225,
@@ -11346,7 +11346,7 @@
         "name": "Ra Mi-ran",
         "character": "Ra Mi-Ran",
         "profilePath": "https://image.tmdb.org/t/p/w342/45jkWK6vQpQo32FsbGMSDrZig62.jpg",
-        "popularity": 1.5778
+        "popularity": 3.3076
       },
       {
         "id": 2173678,
@@ -11354,7 +11354,7 @@
         "name": "Yeon Je-hyung",
         "character": "Yeon Jae-Hyeong",
         "profilePath": "https://image.tmdb.org/t/p/w342/vnsbMaEOLYnTc1LLjgZ9TQ9ihZP.jpg",
-        "popularity": 0.776
+        "popularity": 1.0585
       },
       {
         "id": 1860477,
@@ -11362,7 +11362,7 @@
         "name": "Jeong Ji-sun",
         "character": "Jung Ji-Soon",
         "profilePath": "https://image.tmdb.org/t/p/w342/gclcebJfbKAESnap8DjB6iM2GNw.jpg",
-        "popularity": 0.5112
+        "popularity": 0.5973
       },
       {
         "id": 1454805,
@@ -11370,7 +11370,7 @@
         "name": "Park Soo-young",
         "character": "Na Soo-A",
         "profilePath": "https://image.tmdb.org/t/p/w342/lLI3jc288AfCphhNyo8gFsery2V.jpg",
-        "popularity": 0.9185
+        "popularity": 1.3437
       },
       {
         "id": 2283189,
@@ -11378,10 +11378,10 @@
         "name": "Yoon Seo-hyun",
         "character": "Yoon Seo-Hyun",
         "profilePath": "https://image.tmdb.org/t/p/w342/8OlCJ6wOY5AAliVnnQdU7kxF9IQ.jpg",
-        "popularity": 1.3501
+        "popularity": 2.1029
       }
     ],
-    "updatedAt": "2026-12-04T20:40:51.877Z"
+    "updatedAt": "2026-12-14T20:16:53.951Z"
   },
   {
     "id": "shooting-stars",
